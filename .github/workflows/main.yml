@@ -17,8 +17,7 @@ jobs:
 
       - name: Extract Android app
         run: |
-          mkdir -p app
-          unzip -o app.zip -d app
+          unzip -o app.zip -d .
 
       - name: Set up Java
         uses: actions/setup-java@v5
@@ -26,10 +25,8 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Check Android SDK
-        run: |
-          echo "ANDROID_HOME=$ANDROID_HOME"
-          ls "$ANDROID_HOME"
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
 
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
