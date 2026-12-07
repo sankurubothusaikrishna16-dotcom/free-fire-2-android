@@ -1,0 +1,13 @@
+{
+  "name": "free-fire-2-v9-reborn",
+  "version": "9.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "description": "FREE FIRE 2 V9 Reborn browser battle royale prototype"
+}

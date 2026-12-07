@@ -1,0 +1,24 @@
+FREE FIRE 2 V12 ANDROID EDITION
+================================
+
+What this package is:
+- Android Studio project source, versionCode 12 / versionName 12.0.
+- Carries forward the available V9 Reborn game files as the actual gameplay foundation.
+- Adds Android landscape immersive WebView packaging, responsive mobile HUD and swipe-to-look.
+- The existing game already contains touch movement/action controls, solo bots, loot, weapons, safe zone, vehicles and match HUD.
+
+Important version-history note:
+V10, V11 and V12 were previously discussed as planned milestones, but no separate completed V10/V11/V12 project archives existed. This V12 Android package does not pretend those planned features were already implemented. It packages the available V9 build and adds Android-specific integration.
+
+Build the APK:
+1. Install Android Studio.
+2. Open this folder (contains settings.gradle).
+3. Allow Gradle sync. Install Android SDK Platform 35 and Build Tools if prompted.
+4. Select Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. APK output: app/build/outputs/apk/debug/app-debug.apk
+
+Requirements / limitations:
+- Phone needs internet to load Three.js and Socket.IO ES modules from jsDelivr CDN.
+- Solo training is the intended Android mode in this package.
+- Online multiplayer requires a publicly reachable, separately hosted Socket.IO server. The desktop localhost server is not reachable from the phone by using localhost.
+- This environment did not have Android SDK/Gradle build tools, so the APK has not been compiled here.
